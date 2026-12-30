@@ -3,6 +3,6 @@ phonology-engine
 conllu<3
 huggingface_hub
 datasets==4.8.5
-pyarrow==23.0.1
+pyarrow==26.0.1
 git+https://github.com/aleksas/morpho-tagsets-lt.git
 git+https://github.com/aleksas/lki.git
